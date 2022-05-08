@@ -12,8 +12,8 @@ Represents a contry
 An exemple with France 
 ````json
 {
-	name: "France",
-	shortname: "FR",
-	domainSuffix: "fr"
+	"name": "France",
+	"shortname": "FR",
+	"domainSuffix": "fr"
 }
 ````

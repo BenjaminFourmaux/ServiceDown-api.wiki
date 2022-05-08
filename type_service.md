@@ -14,20 +14,20 @@ Represents a service
 An exemple with the service Orange
 ```` json
 {
-	name: "Orange",
-	cname: "ORANGE",
-	description: "Internet provider",
-	path: "/statut/orange",
-	countries: [
+	"name": "Orange",
+	"cname": "ORANGE",
+	"description": "Internet provider",
+	"path": "/statut/orange",
+	"countries": [
 		{
-			name: "France",
-			shortname: "FR",
-			domainSuffix: "fr"
+			"name": "France",
+			"shortname": "FR",
+			"domainSuffix": "fr"
 		},
 		{
-			namr: "Belgique",
-			shortname: "BE",
-			domainSuffix: "be"
+			"name": "Belgique",
+			"shortname": "BE",
+			"domainSuffix": "be"
 		}
 	]
 }
