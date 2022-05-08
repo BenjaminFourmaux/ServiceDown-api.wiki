@@ -2,12 +2,34 @@
 Represents a service
 
 ## Fields
-| Name |           Descrition         | Type |
-|:----:|:----------------------------:|:----:|
+| Name |          Description         | Type |
+|------|------------------------------|------|
 | name | Name of the service | string |
 | cname | Canomic name of the service. ex: name = Orange France, cname = ORANGEFR | string |
 | description | Short description about the service | string (text) |
 | path | Url path to access this service | string (url) |
-| countries | List of all countries where the service is available  | list<[Country]()> |
+| countries | List of all countries where the service is available  | list<[Country](type_country)> |
 
 ## Exemple
+An exemple with the service Orange
+```` json
+{
+	name: "Orange",
+	cname: "ORANGE",
+	description: "Internet provider",
+	path: "/statut/orange",
+	countries: [
+		{
+			name: "France",
+			shortname: "FR",
+			domainSuffix: "fr"
+		},
+		{
+			namr: "Belgique",
+			shortname: "BE",
+			domainSuffix: "be"
+		}
+	]
+}
+
+````
