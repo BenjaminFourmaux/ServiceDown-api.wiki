@@ -1,2 +1,2 @@
 ## Menu
-* [Endpoints]() 
+* [Endpoints](Endpoints) 
