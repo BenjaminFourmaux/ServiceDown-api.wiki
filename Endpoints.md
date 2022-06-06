@@ -5,7 +5,7 @@ List of available endpoint
 * [list](endpoint_service-list)
 ___
 ### Country
-* [id](endpoint_service-id.md)
+* [id](endpoint_service-id)
 * [list](endpoint_country-list)
 ---
 ### Report
