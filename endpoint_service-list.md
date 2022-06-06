@@ -2,16 +2,15 @@
 list of all services
 
 ## Methods
-``GET``
+![](https://img.shields.io/badge/-GET-green)
 
 ## Request
 ````
 GET api.service-down.com/service/list
-
 ````
 
 ## Response
-return an array of [Service](type_service)
+Return an array of [Service](type_service)
 
 ## Errors
 
