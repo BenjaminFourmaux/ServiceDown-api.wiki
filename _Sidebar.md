@@ -1,3 +1,12 @@
-## Menu
+# Menu
 * [Endpoints](Endpoints) 
+	* Service
+		* [Service/:id](endpoint_service-id)
+		* [Service/list](endpoint_service-list)
+	* Country
+		* [Country/:id](endpoint_country-id)
+		* [Country/list](endpoint_country-list)
 * [Types](Types)
+	* [Service](type_service)
+	* [Country](type_country)
+	* [Error](type_error)
