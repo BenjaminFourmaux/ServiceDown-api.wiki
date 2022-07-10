@@ -13,7 +13,7 @@ Represents a service
 | countries | List of all countries where the service is available  | list<[Country](type_country)> |
 
 ## Exemple
-An exemple with the service Orange
+An example with the service Orange
 ```` json
 {
 	"name": "Orange",

@@ -1,0 +1,43 @@
+# Type : Error
+An error
+
+## Fields
+| Name |          Description         | Type |
+|------|------------------------------|------|
+| error | Body of error | object |
+| error_code | Error code id | int |
+| error_name | Error name | string |
+| error_message | Description about the error | string (text) |
+| trace | Error event id, use it for contacting assistance. (useless now, just for fun) | string (format : sd_trace-[event_id]) |
+
+## Exemple
+An example of an error when to get not available country 
+```` json
+{
+	"error": {
+        "error_code": 102,
+		"eeror_name": "country_not_available"
+        "error_message": "This country is not available",
+        "trace": "sd_trace-22082001"
+    }
+}
+````
+
+## Catch error
+For detect if response has an error, you can find if http response has error field in json.
+`if response contain object 'error' then is an error `
+``` Python
+response = requests.get('https://api.service-down.com/country/400')
+
+if 'error' in response.to_json():
+	raise Error(response.to_json())
+else:
+	# continue treatment
+```
+
+## List of errors
+| Code | Name | Message | HTTP Code | Reason |
+|------|------|---------|-----------|--------|
+| ---- | *Country* | ---- | ---- | ---- |
+| 101 | `country_not_found` | Country id: {country-id} not found | `404` | You want to access a non-existing country id |
+| 102 | `country_not_available`  | This country is not available | `403` | The country has no service or is disabled |

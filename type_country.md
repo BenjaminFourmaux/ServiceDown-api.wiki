@@ -11,7 +11,7 @@ Represents a contry
 | serviceCount | \[Calculated property\] Give the number of services available in this country | number | 
 
 ## Exemple
-An exemple with France 
+An example with France 
 ````json
 {
 	"id": 74,
