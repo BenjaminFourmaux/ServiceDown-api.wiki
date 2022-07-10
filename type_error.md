@@ -15,10 +15,10 @@ An example of an error when to get not available country
 ```` json
 {
 	"error": {
-        "error_code": 102,
-		"eeror_name": "country_not_available",
-        "error_message": "This country is not available",
-        "trace": "sd_trace-22082001"
+    	"error_code": 102,
+		"error_name": "country_not_available",
+		"error_message": "This country is not available",
+		"trace": "sd_trace-22082001"
     }
 }
 ````
