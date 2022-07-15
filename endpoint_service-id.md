@@ -9,15 +9,36 @@ list of all services
 GET api.service-down.com/service/:sevice-id
 ````
 
+## Parameters
+List of url parameters available on this endoint
+
+| Name | Description | Type |
+|------|-------------|------|
+| `fields` (optionnal) | List of field name you need | String List ( separated with ',' ) |
+
+
+
+
 ## Response
 Return a [Country](type_country)
 ```json
 {
-	"id": 74,
-	"name": "France",
-	"shortname": "FR",
-	"domainSuffix": "fr",
-	"serviceCount": 143
+   "id": 146,
+   "name": "Orange",
+   "cname": "ORANGE",
+   "description": null,
+   "path": "/statut/orange-france",
+   "website": null,
+   "twitterUsername": null,
+   "countries": [
+      {
+         "id": 74,
+         "name": "France",
+         "shortname": "FR",
+         "domainSuffix": "fr",
+         "isAvailable": true
+      }
+   ]
 }
 ```
 
