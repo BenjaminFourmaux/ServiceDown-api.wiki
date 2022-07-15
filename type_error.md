@@ -36,10 +36,10 @@ else:
 ```
 
 ## List of errors
-| Code | Name | Message | HTTP Code | Reason |
+| Code | Name | Message | HTTP Code | Cause |
 |:----:|------|---------|:---------:|--------|
 | ---- | *Generic* | ---- | ---- | ---- |
-| 3 | `serializer_no_field` | No field: {requested-field_name} in serializer: {serializer_name} | 400 | You trying to access to a non existing field |
+| 3 | `serializer_no_field` | No field: {requested-field_name} in serializer: {serializer_name} | `400` | You trying to access to a non existing field |
 | ---- | *Country* | ---- | ---- | ---- |
 | 101 | `country_not_found` | Country id: {country-id} not found | `404` | You want to access a non-existing country id |
 | 102 | `country_not_available`  | This country is not available | `403` | The country has no service or is disabled |

@@ -41,7 +41,8 @@ Return a [Service](type_service)
 ````
 
 ## Errors
-
+- [`101 - country_not_found`](type_error.md#)
+- [`102 - country_not_available`](type_error.md#list-of-errors)
 ## Exemple
 
 
