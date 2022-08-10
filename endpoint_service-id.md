@@ -43,6 +43,7 @@ Return a [Country](type_country)
 ```
 
 ## Errors
+- [`3 - serializer_no_field`](type_error#list-of-errors)
 
 ## Exemple
 
