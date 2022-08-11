@@ -10,6 +10,7 @@ You will find the API documentation. Resquest format, list of endpoint, reponse 
 
 ### Method
 If methods are available on the node, they will be indicated by these badges:
+
 ![](https://img.shields.io/badge/-GET-green) ![](https://img.shields.io/badge/-POST-red) ![](https://img.shields.io/badge/-PATCH-yellow) ![](https://img.shields.io/badge/-PUT-blue) ![](https://img.shields.io/badge/-DELETE-black)
 
 
