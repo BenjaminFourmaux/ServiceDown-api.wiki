@@ -1,4 +1,4 @@
-# Country/id
+# Country/:id
 list of all services
 
 ## Methods

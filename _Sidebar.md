@@ -3,6 +3,7 @@
 	* Service
 		* [Service/:id](endpoint_service-id)
 		* [Service/list](endpoint_service-list)
+		* [Service/stats](endpoint_service-stats)
 	* Country
 		* [Country/:id](endpoint_country-id)
 		* [Country/list](endpoint_country-list)
@@ -10,4 +11,5 @@
 	* [Service](type_service)
 	* [Country](type_country)
 	* [Report](type_report)
+	* [Stats](type_stats)
 	* [Error](type_error)

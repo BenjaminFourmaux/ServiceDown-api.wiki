@@ -1,4 +1,4 @@
-# Service/id
+# Service/:id
 list of all services
 
 ## Methods
