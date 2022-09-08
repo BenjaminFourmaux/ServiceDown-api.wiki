@@ -9,4 +9,5 @@ ___
 * [list](endpoint_country-list)
 ---
 ### Report
+- [create](endpoint_report-create)
 ___

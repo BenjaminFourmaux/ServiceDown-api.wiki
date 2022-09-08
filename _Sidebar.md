@@ -7,6 +7,8 @@
 	* Country
 		* [Country/:id](endpoint_country-id)
 		* [Country/list](endpoint_country-list)
+	* Report
+		* [Report/create](endpoint_report-create)
 * [Types](Types)
 	* [Service](type_service)
 	* [Country](type_country)

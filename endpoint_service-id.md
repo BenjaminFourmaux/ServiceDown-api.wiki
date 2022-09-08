@@ -6,18 +6,15 @@ list of all services
 
 ## Request
 ````
-GET api.service-down.com/service/:sevice-id
+GET api.service-down.com/service/:sevice_id
 ````
 
 ## Parameters
-List of url parameters available on this endoint
+List of url parameters available on this endpoint
 
 | Name | Description | Type |
 |------|-------------|------|
 | `fields` (optionnal) | List of field name you need | String List ( separated with ',' ) |
-
-
-
 
 ## Response
 Return a [Country](type_country)
@@ -44,7 +41,4 @@ Return a [Country](type_country)
 
 ## Errors
 - [`3 - serializer_no_field`](type_error#list-of-errors)
-
-## Exemple
-
-
+- [`201 - service_not_found`](type_error#list-of-errors)
