@@ -43,6 +43,7 @@ Return a [Stats](type_stats)
 ## Errors
 - [`101 - country_not_found`](type_error#list-of-errors)
 - [`102 - country_not_available`](type_error#list-of-errors)
+- [`202 - service_not_in_country`](type_error#list-of-errors)
 
 
 

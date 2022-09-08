@@ -46,3 +46,4 @@ Return a list of  [Report](type_report) when request successful
 - [`101 - country_not_found`](type_error#list-of-errors)
 - [`102 - country_not_available`](type_error#list-of-errors)
 - [`201 - service_not_found`](type_error#list-of-errors)
+- [`202 - service_not_in_country`](type_error#list-of-errors)

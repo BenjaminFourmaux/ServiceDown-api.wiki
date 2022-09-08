@@ -42,7 +42,9 @@ else:
 | 2 | `method_not_allowed` | Method: {method-name} not allowed on node: {node-path} | `405` | Your method request is not allowed on the node |
 | 3 | `serializer_no_field` | No field: {requested-field_name} in serializer: {serializer_name} | `400` | You trying to access to a non existing field |
 | ---- | *Country* | ---- | ---- | ---- |
-| 101 | `country_not_found` | Country id: {country-id} not found | `404` | You want to access a non-existing country |
+| 101 | `country_not_found` | Country id: {country_id} not found | `404` | You want to access a non-existing country |
 | 102 | `country_not_available`  | This country is not available | `403` | The country has no service or is disabled |
+| 103 | `country_shortname_not_exist` | Country shortname: '{shortname}' not exist | `404` | You try to get Country by his shortname |
 | ----- | *Service* | ---- | ---- | ---- |
-|  201 | `service_not_found` | Service id: {service-id} not found | `404` | You want to access a non-existing service |
+| 201 | `service_not_found` | Service id: {service_id} not found | `404` | You want to access a non-existing service |
+| 202 | `service_not_in_country` | Service: {service_id} not available in Country: {country_id} | `404` | You trying to get service from country, but this service is not available in this country |
