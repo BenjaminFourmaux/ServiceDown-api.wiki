@@ -6,7 +6,7 @@ Welcome to the ServiceDown-api wiki :books:
 \
 API is a major part of Service Down project, it stores and processes data.
 
-You will find the API documentation. Resquest format, list of endpoint, reponse format, type and more ...
+You will find the API documentation. Request format, list of endpoint, response format, type and more ...
 
 ## Overview
 
