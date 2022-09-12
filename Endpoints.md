@@ -12,3 +12,6 @@ ___
 - [list](endpoint_report-list)
 - [create](endpoint_report-create)
 ___
+### Search
+- [Service](endpoint_search-service)
+---

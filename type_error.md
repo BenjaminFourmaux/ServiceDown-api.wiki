@@ -48,3 +48,5 @@ else:
 | ----- | *Service* | ---- | ---- | ---- |
 | 201 | `service_not_found` | Service id: {service_id} not found | `404` | You want to access a non-existing service |
 | 202 | `service_not_in_country` | Service: {service_id} not available in Country: {country_id} | `404` | You trying to get service from country, but this service is not available in this country |
+| ---- | *Search* | ---- | ---- | ---- |
+| 401 | `missing_query_parameter` | Missing query parameter : 'q' | `400` | You forget th query parameter in url |
