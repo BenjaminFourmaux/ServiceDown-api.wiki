@@ -1,4 +1,4 @@
-# Service/stats
+# Status/stats
 Get stats of a service with country
 Can be stats 1 Hour or stats 24 Hours
 

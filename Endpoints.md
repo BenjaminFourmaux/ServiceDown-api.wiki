@@ -3,6 +3,8 @@ List of available endpoint
 
 ### Service
 * [list](endpoint_service-list)
+* [id](endpoint_service-id)
+* [stats](endpoint_service-stats)
 ___
 ### Country
 * [id](endpoint_service-id)
@@ -12,6 +14,10 @@ ___
 - [list](endpoint_report-list)
 - [create](endpoint_report-create)
 ___
+## Status
+- [types](endpoint_status-types)
+- [current_outage](endpoint_status-current_outage)
+---
 ### Search
 - [Service](endpoint_search-service)
 ---

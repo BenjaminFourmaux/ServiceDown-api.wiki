@@ -3,13 +3,16 @@
 	* Service
 		* [Service/:id](endpoint_service-id)
 		* [Service/list](endpoint_service-list)
-		* [Service/stats](endpoint_service-stats)
+		* [Service/stats](endpoint_status-types.md)
 	* Country
 		* [Country/:id](endpoint_country-id)
 		* [Country/list](endpoint_country-list)
 	* Report
 		* [Report/list](endpoint_report-list)
 		* [Report/create](endpoint_report-create)
+	* Status
+		* [Status/types](endpoint_status-types)
+		* [Status/current_outage](endpoint_status-current_outage)
 	* Search
 		* [Service](endpoint_search-service)
 * [Types](Types)
