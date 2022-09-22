@@ -4,6 +4,7 @@
 		* [Service/:id](endpoint_service-id)
 		* [Service/list](endpoint_service-list)
 		* [Service/stats](endpoint_status-types.md)
+		* [Service/with_status](endpoint_service-with_status)
 	* Country
 		* [Country/:id](endpoint_country-id)
 		* [Country/list](endpoint_country-list)
@@ -21,4 +22,5 @@
 	* [Report](type_report)
 	* [Stats](type_stats)
 	* [Status](type_status)
+	* [Paging](type_paging)
 	* [Error](type_error)

@@ -4,6 +4,7 @@ List of available endpoint
 ### Service
 * [list](endpoint_service-list)
 * [id](endpoint_service-id)
+* [with_status](endpoint_service-with_status)
 * [stats](endpoint_service-stats)
 ___
 ### Country
