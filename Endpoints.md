@@ -4,7 +4,7 @@ List of available endpoint
 ### Service
 * [list](endpoint_service-list)
 * [id](endpoint_service-id)
-* [with_status](endpoint_service-with_status)
+* [with_status](endpoint_service-list_with_status.md)
 * [stats](endpoint_service-stats)
 ___
 ### Country
@@ -17,6 +17,7 @@ ___
 ___
 ## Status
 - [types](endpoint_status-types)
+- [service](endpoint_status-service)
 - [current_outage](endpoint_status-current_outage)
 ---
 ### Search
