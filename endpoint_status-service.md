@@ -10,11 +10,45 @@ GET api.service-down.net/status/service/:service_id/country/:country_id
 ````
 
 ## Response
-Return [Status](type_status)
+Return current [Status](type_status) and [Stats 24h](type_stats) with the service Orange
 ```json
 {
-	"id": 1,
-	"label": "ok"
+	"currentStatus": {
+		"id": 1,
+		"label": "ok"
+	},
+	"stats24h": {
+		"id": 22,
+		"service": 146,
+		"country": 74,
+		"intervals": [
+			1,
+			4,
+			3,
+			4,
+			7,
+			20,
+			14,
+			8,
+			1,
+			0,
+			0,
+			0,
+			2,
+			4,
+			4,
+			9,
+			12,
+			10,
+			6,
+			2,
+			0,
+			1,
+			5,
+			0,
+		],
+		"totalReport": 123
+	}
 }
 ```
 
