@@ -6,7 +6,7 @@ Get current status of a service from a country
 
 ## Request
 ````
-GET api.service-down.com/status/service/:service_id/country/:country_id
+GET api.service-down.net/status/service/:service_id/country/:country_id
 ````
 
 ## Response

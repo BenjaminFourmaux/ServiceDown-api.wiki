@@ -1,5 +1,5 @@
 # Type :  Country
-Represents a contry 
+Represents a country 
 
 ## Fields
 | Name |          Description         | Type |

@@ -6,7 +6,7 @@ list of all services from a country with current status
 
 ## Request
 ````
-GET api.service-down.com/service/country/:country_id/with_status
+GET api.service-down.net/service/country/:country_id/with_status
 ````
 
 ## Parameters

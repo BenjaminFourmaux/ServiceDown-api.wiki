@@ -6,7 +6,7 @@ list of all services
 
 ## Request
 ````
-POST api.service-down.com/report
+POST api.service-down.net/report
 ````
 
 ## Parameters

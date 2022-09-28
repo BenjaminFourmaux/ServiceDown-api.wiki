@@ -6,7 +6,7 @@ Get service currently outage
 
 ## Request
 ````
-GET api.service-down.com/status/current_outage
+GET api.service-down.net/status/current_outage
 ````
 
 ## Parameters

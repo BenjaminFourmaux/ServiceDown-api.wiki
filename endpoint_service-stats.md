@@ -7,9 +7,9 @@ Can be stats 1 Hour or stats 24 Hours
 
 ## Request
 ````
-GET api.service-down.com/service/:sevice_id/country/:country_id/stats_1h
+GET api.service-down.net/service/:sevice_id/country/:country_id/stats_1h
 or
-GET api.service-down.com/service/:sevice_id/country/:country_id/stats_24h
+GET api.service-down.net/service/:sevice_id/country/:country_id/stats_24h
 ````
 
 ## Parameters

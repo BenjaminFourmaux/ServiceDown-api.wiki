@@ -27,7 +27,7 @@ An example of an error when to get not available country
 For detect if response has an error, you can find if http response has error field in json.
 `if response contain object 'error' then is an error `
 ``` Python
-response = requests.get('https://api.service-down.com/country/400')
+response = requests.get('https://api.service-down.net/country/400')
 
 if 'error' in response.to_json():
 	raise Error(response.to_json())

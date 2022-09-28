@@ -6,7 +6,7 @@ Find services by name
 
 ## Request
 ````
-GET api.service-down.com/search/service
+GET api.service-down.net/search/service
 ````
 
 ## Parameters

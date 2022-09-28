@@ -6,7 +6,7 @@ list of all services
 
 ## Request
 ````
-GET api.service-down.com/report/:service_id/:country_id
+GET api.service-down.net/report/:service_id/:country_id
 ````
 
 ## Parameters

@@ -14,7 +14,7 @@ You will find the API documentation. Request format, list of endpoint, response 
 All transfer protocols use HTTP 1.1 and all endpoints require HTTPS.
 
 ### Host URL
-All requests are passed to the `api.service-down.com` host URL.
+All requests are passed to the `api.service-down.net` host URL.
 
 ### Authentification
 No authentification method is required to query the API 

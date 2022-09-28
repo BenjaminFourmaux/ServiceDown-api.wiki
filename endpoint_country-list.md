@@ -6,7 +6,7 @@ list of all services
 
 ## Request
 ````
-GET api.service-down.com/country/list
+GET api.service-down.net/country/list
 ````
 
 ## Response

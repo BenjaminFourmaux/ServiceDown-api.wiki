@@ -6,7 +6,7 @@ Retrieve all stats type
 
 ## Request
 ````
-GET api.service-down.com/status/types
+GET api.service-down.net/status/types
 ````
 
 ## Response
