@@ -42,6 +42,7 @@ else:
 | 2 | `method_not_allowed` | Method: {method-name} not allowed on node: {node-path} | `405` | Your method request is not allowed on the node |
 | 3 | `serializer_no_field` | No field: {requested-field_name} in serializer: {serializer_name} | `400` | You trying to access to a non existing field |
 | 4 | `paging_index_out_of_range` | Paging index: {index} out of range ({start_index}, {end_index})| `400` | Your page index is out of paging range | 
+| 5 | `url_parameter_missing` | Url parameter missing | `400` | Your request has no required URL parameter |
 | ---- | *Country* | ---- | ---- | ---- |
 | 101 | `country_not_found` | Country id: {country_id} not found | `404` | You want to access a non-existing country |
 | 102 | `country_not_available`  | This country is not available | `403` | The country has no service or is disabled |
