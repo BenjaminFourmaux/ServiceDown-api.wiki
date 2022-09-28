@@ -5,6 +5,7 @@
 		* [Service/list](endpoint_service-list)
 		* [Service/stats](endpoint_status-types.md)
 		* [Service/with_status](endpoint_service-list_with_status.md)
+		* [Service/by_path](endpoint_service-by_path)
 	* Country
 		* [Country/:id](endpoint_country-id)
 		* [Country/list](endpoint_country-list)

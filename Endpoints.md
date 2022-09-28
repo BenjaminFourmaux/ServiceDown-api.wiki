@@ -6,6 +6,7 @@ List of available endpoint
 * [id](endpoint_service-id)
 * [with_status](endpoint_service-list_with_status.md)
 * [stats](endpoint_service-stats)
+* [by_path](endpoint_service-by_path)
 ___
 ### Country
 * [id](endpoint_service-id)

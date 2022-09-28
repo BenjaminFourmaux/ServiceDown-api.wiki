@@ -1,4 +1,4 @@
-r# Service/:id
+# Service/:id
 list of all services
 
 ## Methods
@@ -17,7 +17,7 @@ List of url parameters available on this endpoint
 | `fields` (optionnal) | List of field name you need | String List ( separated with ',' ) |
 
 ## Response
-Return a [Country](type_country)
+Return a [Service](type_service)
 ```json
 {
    "id": 146,
